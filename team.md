@@ -1,4 +1,5 @@
 # Informacje o członku zespołu
-Imię:
-Nazwisko:
-Ulubiona technologia:
+Imię: Jakub
+Nazwisko: Pabian
+Ulubiona technologia: Git
+
